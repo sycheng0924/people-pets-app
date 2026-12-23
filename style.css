@@ -1,6 +1,6 @@
 @font-face { font-family: Gabarito; src: url(Gabarito.ttf); font-weight: 400 900; font-display: swap; }
 @font-face { font-family: Figtree; src: url(Figtree.ttf); font-weight: 300 900; font-display: swap; }
-:root { --ink: #2a1533; --soft: #5e4a68; --curtain: #b3123e; --shade: #f0ecf3; }
+:root { --ink: #2a1533; --soft: #5e4a68; --curtain: #5140b0; --shade: #f0ecf3; }
 * { box-sizing: border-box; }
 body { margin: 0; background: #fff; color: var(--ink); font: 1.0625rem/1.6 Figtree, system-ui, sans-serif; }
 .wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
