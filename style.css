@@ -1,0 +1,27 @@
+@font-face { font-family: Gabarito; src: url(Gabarito.ttf); font-weight: 400 900; font-display: swap; }
+@font-face { font-family: Figtree; src: url(Figtree.ttf); font-weight: 300 900; font-display: swap; }
+:root { --ink: #2a1533; --soft: #5e4a68; --curtain: #b3123e; --shade: #f0ecf3; }
+* { box-sizing: border-box; }
+body { margin: 0; background: #fff; color: var(--ink); font: 1.0625rem/1.6 Figtree, system-ui, sans-serif; }
+.wrap { max-width: 42rem; margin: 0 auto; padding: 0 1.25rem; }
+a { color: var(--curtain); }
+a:focus-visible { outline: 3px solid var(--curtain); outline-offset: 3px; }
+h1, h2, h3, .brand { font-family: Gabarito, system-ui, sans-serif; line-height: 1.15; }
+h1 { text-wrap: balance; font-size: clamp(2rem, 7vw, 3rem); margin: 2rem 0 1rem; }
+h2 { font-size: 1.5rem; margin: 2.5rem 0 .5rem; }
+h3 { font-size: 1.125rem; margin: 1.5rem 0 .25rem; }
+p, ul { margin: 0 0 1rem; }
+ul { padding-left: 1.25rem; }
+li { margin-bottom: .4rem; }
+.meta { color: var(--soft); }
+.top { padding-block: 1rem; }
+.brand { display: inline-flex; align-items: center; gap: .75rem; font-size: 1.375rem; font-weight: 700; color: var(--ink); text-decoration: none; }
+.brand img { width: 44px; height: 44px; border-radius: 10px; }
+.booth { display: grid; grid-template-columns: repeat(4, 1fr); gap: 4px; }
+.booth svg { display: block; width: 100%; height: auto; }
+@media (max-width: 34rem) { .booth { grid-template-columns: repeat(2, 1fr); } }
+.contact { background: var(--shade); margin: 2.5rem 0; padding: 1.25rem; }
+.contact h2 { margin-top: 0; }
+.contact p:last-child { margin-bottom: 0; }
+footer { border-top: 1px solid var(--shade); padding: 1.25rem 0 2rem; }
+footer .wrap { display: flex; flex-wrap: wrap; gap: .5rem 1.5rem; justify-content: space-between; }
